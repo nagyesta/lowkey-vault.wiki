@@ -1,7 +1,42 @@
 # Key types and protection methods
 
-Lowkey Vault supports the full list of key types supported by [Azure Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/keys/about-keys#key-types-and-protection-methods)
+Lowkey Vault supports the full list of key types supported by [Azure Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/keys/about-keys#key-types-and-protection-methods) although [not all algorithms](https://docs.microsoft.com/en-us/azure/key-vault/keys/about-keys-details) are supported for them in crypto operations.
 
-| Key type     | Software protected | Simulated HSM |
-| ------------ | ------------------ | ------------- |
-| RSA 2k       | ✅ | ✅ | 
+| Key type     | Software protected | Simulated HSM | Encrypt/Decrypt algorithms | Sign/Verify algorithms |
+| ------------ | ------------------ | ------------- | -------------------------- | ---------------------- |
+| RSA 2k       | ✅ | ✅ | RSA1_5, RSA-OAEP, RSA-OAEP-256 | PS256, PS384, PS512, RS256, RS384, RS512 |
+| RSA 3k       | ✅ | ✅ | RSA1_5, RSA-OAEP, RSA-OAEP-256 | PS256, PS384, PS512, RS256, RS384, RS512 |
+| RSA 4k       | ✅ | ✅ | RSA1_5, RSA-OAEP, RSA-OAEP-256 | PS256, PS384, PS512, RS256, RS384, RS512 |
+| EC P-256     | ✅ | ✅ | ❌ | ES256  |
+| EC P-256K    | ✅ | ✅ | ❌ | ES256K | 
+| EC P-384     | ✅ | ✅ | ❌ | ES384  |
+| EC P-512     | ✅ | ✅ | ❌ | ES512  |
+| AES 128      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
+| RSA 192      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
+| RSA 256      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
+
+# Key APIs
+
+Please see the following table for the list of supported key APIs.
+
+| Endpoint            | Azure REST API reference | API version supported | Notes                      |
+| ------------------- | ------------------------ | --------------------- | -------------------------- |
+| Create key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/create-key/create-key) | `7.2` | |
+| Get key versions    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-versions/get-key-versions) | `7.2` | |
+| Get key             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key/get-key) | `7.2` | |
+| Get keys            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-keys/get-keys) | `7.2` | List keys |
+| Update key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key/update-key) | `7.2` | |
+| Delete key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/delete-key/delete-key) | `7.2` | |
+| Get deleted key     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-key/get-deleted-key) | `7.2` | |
+| Get deleted keys    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-keys/get-deleted-keys) | `7.2` | List deleted keys |
+| Purge deleted key   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/purge-deleted-key/purge-deleted-key) | ❌ | |
+| Recover deleted key | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/recover-deleted-key/recover-deleted-key) | `7.2` | |
+| Encrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/encrypt/encrypt) | `7.2` | |
+| Wrap Key            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/wrap-key/wrap-key) | `7.2` | |
+| Decrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/decrypt/decrypt) | `7.2` | |
+| Unwrap Key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/unwrap-key/unwrap-key) | `7.2` | |
+| Sign                | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/sign/sign) | `7.2` | Since `v0.8.0` |
+| Verify              | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/verify/verify) | `7.2` |  Since `v0.8.0` |
+| Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | ❌ | |
+| Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | ❌ | |
+| Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | ❌ | |
