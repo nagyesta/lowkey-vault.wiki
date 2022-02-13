@@ -1,0 +1,18 @@
+# Secrets APIs
+
+Please see the following table for the list of supported secrets APIs.
+
+| Endpoint               | Azure REST API reference | API version supported | Notes                      |
+| ---------------------- | ------------------------ | --------------------- | -------------------------- |
+| Set secret             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/set-secret/set-secret) | `7.2` | |
+| Get secret versions    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-secret-versions/get-secret-versions) | `7.2` | |
+| Get secret             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-secret/get-secret) | `7.2` | |
+| Get secrets            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-secrets/get-secrets) | `7.2` | List secrets |
+| Update secret          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/update-secret/update-secret) | `7.2` | |
+| Delete secret          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/delete-secret/delete-secret) | `7.2` | |
+| Get deleted secret     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-deleted-secret/get-deleted-secret) | `7.2` | |
+| Get deleted secrets    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-deleted-secrets/get-deleted-secrets) | `7.2` | List deleted secrets |
+| Purge deleted secret   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/purge-deleted-secret/purge-deleted-secret) | ❌ | |
+| Recover deleted secret | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/recover-deleted-secret/recover-deleted-secret) | `7.2` | |
+| Restore secret         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/restore-secret/restore-secret) | ❌ | |
+| Backup secret          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/backup-secret/backup-secret) | ❌ | |
