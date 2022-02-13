@@ -12,8 +12,8 @@ Lowkey Vault supports the full list of key types supported by [Azure Key Vault](
 | EC P-384     | ✅ | ✅ | ❌ | ES384  |
 | EC P-512     | ✅ | ✅ | ❌ | ES512  |
 | AES 128      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
-| RSA 192      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
-| RSA 256      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
+| AES 192      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
+| AES 256      | ❌ | ✅ | AES-CBC, AES-CBC Pad | ❌ |
 
 # Key APIs
 
