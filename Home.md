@@ -4,4 +4,7 @@ Welcome to the Lowkey Vault wiki!
 
 ## Table of contents
 
-TBD
+- Features
+  - [Keys](https://github.com/nagyesta/lowkey-vault/wiki/Key-Vault-feature-reference)
+  - [Secrets](https://github.com/nagyesta/lowkey-vault/wiki/Secrets-feature-reference)
+- [Support us!](https://github.com/nagyesta/lowkey-vault/wiki/Show-your-support!)
