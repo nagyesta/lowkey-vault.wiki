@@ -36,7 +36,7 @@ Please see the following table for the list of supported key APIs.
 | Decrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/decrypt/decrypt) | `7.2` | |
 | Unwrap Key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/unwrap-key/unwrap-key) | `7.2` | |
 | Sign                | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/sign/sign) | `7.2` | Since `v0.8.0` |
-| Verify              | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/verify/verify) | `7.2` |  Since `v0.8.0` |
-| Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | ❌ | |
+| Verify              | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/verify/verify) | `7.2` | Since `v0.8.0` |
+| Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | `7.2` | Since `v0.9.0` |
 | Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | ❌ | |
 | Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | ❌ | |
