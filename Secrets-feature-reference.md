@@ -12,7 +12,7 @@ Please see the following table for the list of supported secrets APIs.
 | Delete secret          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/delete-secret/delete-secret) | `7.2` | |
 | Get deleted secret     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-deleted-secret/get-deleted-secret) | `7.2` | |
 | Get deleted secrets    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/get-deleted-secrets/get-deleted-secrets) | `7.2` | List deleted secrets |
-| Purge deleted secret   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/purge-deleted-secret/purge-deleted-secret) | ❌ | |
+| Purge deleted secret   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/purge-deleted-secret/purge-deleted-secret) | `7.2` | Since `v0.11.0` |
 | Recover deleted secret | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/recover-deleted-secret/recover-deleted-secret) | `7.2` | |
 | Restore secret         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/restore-secret/restore-secret) | ❌ | |
 | Backup secret          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/secrets/backup-secret/backup-secret) | ❌ | |
