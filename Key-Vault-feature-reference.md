@@ -29,7 +29,7 @@ Please see the following table for the list of supported key APIs.
 | Delete key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/delete-key/delete-key) | `7.2` | |
 | Get deleted key     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-key/get-deleted-key) | `7.2` | |
 | Get deleted keys    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-keys/get-deleted-keys) | `7.2` | List deleted keys |
-| Purge deleted key   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/purge-deleted-key/purge-deleted-key) | ❌ | |
+| Purge deleted key   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/purge-deleted-key/purge-deleted-key) | `7.2` | Since `v0.11.0` |
 | Recover deleted key | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/recover-deleted-key/recover-deleted-key) | `7.2` | |
 | Encrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/encrypt/encrypt) | `7.2` | |
 | Wrap Key            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/wrap-key/wrap-key) | `7.2` | |
