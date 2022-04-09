@@ -17,6 +17,14 @@ In case:
 
 You can easily decode the Base64 string (please don't forget about the lack of padding) from the response, then decompress the GZip compressed JSON backup produced by Lowkey Vault.
 
+Decompression can be done using the ```unpackBackup(byte[])``` method of [LowkeyVaultManagementClient](https://github.com/nagyesta/lowkey-vault/blob/57e00b56876518a3183c6ac6862b08e496995693/lowkey-vault-client/src/main/java/com/github/nagyesta/lowkeyvault/http/management/LowkeyVaultManagementClient.java#L31).
+
 ## To write backup content
 
 Put together a valid JSON backup string, then use GZip to compress it, then encode using Base64 (without using padding) when creating your restore request.
+
+Compression can be done using the ```compressBackup(String)``` method of [LowkeyVaultManagementClient](https://github.com/nagyesta/lowkey-vault/blob/57e00b56876518a3183c6ac6862b08e496995693/lowkey-vault-client/src/main/java/com/github/nagyesta/lowkeyvault/http/management/LowkeyVaultManagementClient.java#L33).
+
+## Sample backups
+
+A few examples of sample backups using API version ```7.2``` can be found [here](https://github.com/nagyesta/lowkey-vault/tree/main/lowkey-vault-docker/src/test/resources/json/backups).
