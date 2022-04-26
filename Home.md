@@ -9,3 +9,9 @@ Welcome to the Lowkey Vault wiki!
   - [Secrets](https://github.com/nagyesta/lowkey-vault/wiki/Secrets-feature-reference)
   - [Backup format](https://github.com/nagyesta/lowkey-vault/wiki/Backup-format-in-Lowkey-Vault)
 - [Support us!](https://github.com/nagyesta/lowkey-vault/wiki/Show-your-support!)
+- Examples
+  - [How to use Lowkey Vault in your tests?](https://github.com/nagyesta/lowkey-vault/wiki/Example:-How-can-you-use-Lowkey-Vault-in-your-tests)
+
+## Conferences and presentations
+
+- Lowkey Vault will be presented at [FREE SOFTWARE CONFERENCE 2022](https://freesoftwareconference.eu/schedule/event/94)
