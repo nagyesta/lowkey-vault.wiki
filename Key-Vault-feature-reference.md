@@ -40,3 +40,8 @@ Please see the following table for the list of supported key APIs.
 | Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | `7.2` | Since `v0.9.0` |
 | Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | `7.2` | Since `v1.0.0` |
 | Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | `7.2` | Since `v1.0.0` |
+| Get key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-rotation-policy/get-key-rotation-policy) | | New in `7.3` |
+| Get random bytes    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-random-bytes/get-random-bytes) | | New in `7.3` |
+| Rotate key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/rotate-key/rotate-key) | | New in `7.3` |
+| Update key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key-rotation-policy/update-key-rotation-policy) | | New in `7.3` |
+| Release (key)       | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/release/release) | | New in `7.3` |
