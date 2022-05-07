@@ -21,25 +21,25 @@ Please see the following table for the list of supported key APIs.
 
 | Endpoint            | Azure REST API reference | API version supported | Notes                      |
 | ------------------- | ------------------------ | --------------------- | -------------------------- |
-| Create key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/create-key/create-key) | `7.2` | |
-| Get key versions    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-versions/get-key-versions) | `7.2` | |
-| Get key             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key/get-key) | `7.2` | |
-| Get keys            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-keys/get-keys) | `7.2` | List keys |
-| Update key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key/update-key) | `7.2` | |
-| Delete key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/delete-key/delete-key) | `7.2` | |
-| Get deleted key     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-key/get-deleted-key) | `7.2` | |
-| Get deleted keys    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-keys/get-deleted-keys) | `7.2` | List deleted keys |
-| Purge deleted key   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/purge-deleted-key/purge-deleted-key) | `7.2` | Since `v0.11.0` |
-| Recover deleted key | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/recover-deleted-key/recover-deleted-key) | `7.2` | |
-| Encrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/encrypt/encrypt) | `7.2` | |
-| Wrap Key            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/wrap-key/wrap-key) | `7.2` | |
-| Decrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/decrypt/decrypt) | `7.2` | |
-| Unwrap Key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/unwrap-key/unwrap-key) | `7.2` | |
-| Sign                | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/sign/sign) | `7.2` | Since `v0.8.0` |
-| Verify              | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/verify/verify) | `7.2` | Since `v0.8.0` |
-| Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | `7.2` | Since `v0.9.0` |
-| Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | `7.2` | Since `v1.0.0` |
-| Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | `7.2` | Since `v1.0.0` |
+| Create key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/create-key/create-key) | `7.2`, `7.3` | |
+| Get key versions    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-versions/get-key-versions) | `7.2`, `7.3` | |
+| Get key             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key/get-key) | `7.2`, `7.3` | |
+| Get keys            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-keys/get-keys) | `7.2`, `7.3` | List keys |
+| Update key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key/update-key) | `7.2`, `7.3` | |
+| Delete key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/delete-key/delete-key) | `7.2`, `7.3` | |
+| Get deleted key     | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-key/get-deleted-key) | `7.2`, `7.3` | |
+| Get deleted keys    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-deleted-keys/get-deleted-keys) | `7.2`, `7.3` | List deleted keys |
+| Purge deleted key   | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/purge-deleted-key/purge-deleted-key) | `7.2`, `7.3` | Since `v0.11.0` |
+| Recover deleted key | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/recover-deleted-key/recover-deleted-key) | `7.2`, `7.3` | |
+| Encrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/encrypt/encrypt) | `7.2`, `7.3` | |
+| Wrap Key            | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/wrap-key/wrap-key) | `7.2`, `7.3` | |
+| Decrypt             | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/decrypt/decrypt) | `7.2`, `7.3` | |
+| Unwrap Key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/unwrap-key/unwrap-key) | `7.2`, `7.3` | |
+| Sign                | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/sign/sign) | `7.2`, `7.3` | Since `v0.8.0` |
+| Verify              | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/verify/verify) | `7.2`, `7.3` | Since `v0.8.0` |
+| Import key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/import-key/import-key) | `7.2`, `7.3` | Since `v0.9.0` |
+| Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | `7.2`, `7.3` | Since `v1.0.0` |
+| Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | `7.2`, `7.3` | Since `v1.0.0` |
 | Get key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-rotation-policy/get-key-rotation-policy) | | New in `7.3` |
 | Get random bytes    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-random-bytes/get-random-bytes) | | New in `7.3` |
 | Rotate key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/rotate-key/rotate-key) | | New in `7.3` |
