@@ -45,3 +45,5 @@ Please see the following table for the list of supported key APIs.
 | Rotate key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/rotate-key/rotate-key) | | New in `7.3` |
 | Update key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key-rotation-policy/update-key-rotation-policy) | | New in `7.3` |
 | Release (key)       | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/release/release) | | New in `7.3` |
+
+*Basic support of API version `7.3` was added in `v1.3.0`.
