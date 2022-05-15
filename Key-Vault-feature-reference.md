@@ -41,7 +41,7 @@ Please see the following table for the list of supported key APIs.
 | Restore key         | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/restore-key/restore-key) | `7.2`, `7.3` | Since `v1.0.0` |
 | Backup key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/backup-key/backup-key) | `7.2`, `7.3` | Since `v1.0.0` |
 | Get key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-key-rotation-policy/get-key-rotation-policy) | | New in `7.3` |
-| Get random bytes    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-random-bytes/get-random-bytes) | | New in `7.3` |
+| Get random bytes    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-random-bytes/get-random-bytes) | `7.3` | Since `1.5.0` |
 | Rotate key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/rotate-key/rotate-key) | | New in `7.3` |
 | Update key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key-rotation-policy/update-key-rotation-policy) | | New in `7.3` |
 | Release (key)       | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/release/release) | | New in `7.3` |
