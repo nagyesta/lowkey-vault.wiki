@@ -17,4 +17,5 @@ Welcome to the Lowkey Vault wiki!
 
 ## Conferences and presentations
 
-- Lowkey Vault debuted at [FREE SOFTWARE CONFERENCE 2022](https://freesoftwareconference.eu/schedule/event/94) [PDF](https://github.com/nagyesta/lowkey-vault/blob/wiki_assets/.github/assets/LowkeyVault_AzureKeyVaultOnADevMachine_InlineDemo.pdf)
+- Lowkey Vault debuted at [FREE SOFTWARE CONFERENCE 2022](https://freesoftwareconference.eu/schedule/event/94)
+  - [See presentation as PDF](https://github.com/nagyesta/lowkey-vault/blob/wiki_assets/.github/assets/LowkeyVault_AzureKeyVaultOnADevMachine_InlineDemo.pdf)
