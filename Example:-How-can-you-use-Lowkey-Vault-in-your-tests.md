@@ -8,3 +8,7 @@ Please find it here: https://github.com/nagyesta/lowkey-vault-example
 ### .Net
 
 Please find it here: https://github.com/nagyesta/lowkey-vault-example-dotnet
+
+### Python
+
+Please find it here: https://github.com/nagyesta/lowkey-vault-example-python
