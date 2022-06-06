@@ -27,4 +27,8 @@ Compression can be done using the ```compressBackup(String)``` method of [Lowkey
 
 ## Sample backups
 
-A few examples of sample backups using API version ```7.2``` can be found [here](https://github.com/nagyesta/lowkey-vault/tree/main/lowkey-vault-docker/src/test/resources/json/backups).
+A few examples of sample backups using API version ```7.2``` and ```7.3``` can be found [here](https://github.com/nagyesta/lowkey-vault/tree/main/lowkey-vault-docker/src/test/resources/json/backups).
+
+### Warning!
+
+The inclusion of rotation policy is a breaking change in backups. In case you have old backups using ```v1.5.x``` or earlier, and you wish to use them with ```v1.6.x``` or later Lowkey Vault, please wrap your uncompressed JSON in a ```{ "versions": <existing_array> }```format
