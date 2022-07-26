@@ -19,7 +19,7 @@ If you have already initialized Lowkey Vault by importing vaults/keys/secrets at
 
 ### 3. Connecting using HTTPS
 
-As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS. Therefore, Lowkey Vault is shipping with a self-signed certificate. This means that by default, every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case (by default).
+As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS as well. Therefore, Lowkey Vault is shipping with a self-signed certificate. This means that every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case. It is recommended to rely on strict certificate validation by default and only accept self-signed certificates as an exception on the specific envs.
 
 ### 4. Using multiple subdomains (optional)
 
@@ -29,7 +29,7 @@ In every other case, you need to read this section. As the actual vaults inside 
 
 ### 5. Authentication
 
-The real Azure Key Vault authentication supports a number of ways we can provide our credentials. Unfortunately, since Lowkey Vault is not a real service and does not integrate with any Azure service, we can't and shouldn't rely on the real authentication. This means in practice, that when we are preparing our test code and the Key Vault client of the Azure SDK we are using, we need to use a Fake credential token. This is roughly the same on each language, there is a base type for token credentials which is the root of all specific credentials. We need to set up our own credential implementation that is not doing anything in general, only returning a dummy string when asked for a token.
+The real Azure Key Vault authentication supports a number of ways we can provide our credentials. Unfortunately, since Lowkey Vault is not a real service and does not integrate with any Azure services, we can't and shouldn't rely on the real authentication. This means in practice, that when we are preparing our test Key Vault client of the Azure SDK we are using, we need to use a Fake credential token. This is roughly the same on each language. There is a base type for token credentials which is the root of all specific credentials. We need to set up our own credential implementation that is not doing anything in general, only returning a dummy string when asked for a token.
 
 ### 6. Using the vault
 
