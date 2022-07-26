@@ -1,22 +1,48 @@
 Although it is not rocket-science to use Lowkey Vault, it is not trivial either.
-We have prepared example projects to make it a bit more easy.
+We have prepared example projects to make it a bit more easy. Before you would scroll down to find the example you need, please consider reading the following general description.
 
-### Java
+## In general
 
-Please find it here: https://github.com/nagyesta/lowkey-vault-example
+To start Lowkey Vault, and integrate it with your test code, you need the things listed below.
 
-### .Net
+### 1. Start Lowkey Vault
 
-Please find it here: https://github.com/nagyesta/lowkey-vault-example-dotnet
+You have multiple options ([Jar](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/README.md), [Docker](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-docker/README.md), [Testcontainers](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-testcontainers/README.md)) to start up your app, but one thing is common: you need to figure out which features you will need and set the start-up parameters accordingly. You can find the complete list of supported parameters [here](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/README.md).
 
-### Python
+In case you decide to use Docker, you can start with the [readme](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-docker/README.md) for the basics or see [this](https://github.com/nagyesta/lowkey-vault-example-docker) example project to see a more complex demo.
 
-Please find it here: https://github.com/nagyesta/lowkey-vault-example-python
+**You will need to remember which port you are using, and whether you have automatically initialized vaults and test data.**
 
-### Go
+### 2. Prepare your test double
 
-Please find it here: https://github.com/nagyesta/lowkey-vault-example-go
+If you have already initialized Lowkey Vault by importing vaults/keys/secrets at startup, and you don't need anything else for your tests, you can skip this step. Otherwise, you should connect to your Lowkey Vault instance using the [management API](https://github.com/nagyesta/lowkey-vault#management-api) to manage your vaults and add content to them using the familiar Keys or Secrets SDK of the language you are using for Azure integration. Please read the following steps to see how you can connect in case you are not familiar with it so far.
 
-### Docker
+### 3. Connecting using HTTPS
 
-Please find it here: https://github.com/nagyesta/lowkey-vault-example-docker
+As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS. Therefore, Lowkey Vault is shipping with a self-signed certificate. This means that by default, every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case (by default).
+
+### 4. Using multiple subdomains (optional)
+
+If you need only one vault, you can simply use `https://localhost:8443` (or the port number you have selected in step 1). 
+
+In every other case, you need to read this section. As the actual vaults inside Lowkey Vault are identified by their base URLs due to the fact that client SDKs are expecting this too, we needed to allow using different subdomains for each vault. At the same time, we will still end up using localhost when connecting to the instance. To solve this, you might want to consider using the `Host` HTTP header to tell Lowkey Vault which vault you want to use, while sending your requests to the localhost address. The [Java client](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-client/README.md) can solve this by introducing the concept of logical and physical addresses, sending the request to the physical address, but automatically setting the `Host` header to the value provided by the test code. For exmple our test code would set up a client to connect to `https://default.localhost:8443` but under the hood the logical address would be translated to `https://localhost:10443` where the container is listening and the request is sent there with the `Host` header using the logical `default.localhost:8443` value.
+
+### 5. Authentication
+
+The real Azure Key Vault authentication supports a number of ways we can provide our credentials. Unfortunately, since Lowkey Vault is not a real service and does not integrate with any Azure service, we can't and shouldn't rely on the real authentication. This means in practice, that when we are preparing our test code and the Key Vault client of the Azure SDK we are using, we need to use a Fake credential token. This is roughly the same on each language, there is a base type for token credentials which is the root of all specific credentials. We need to set up our own credential implementation that is not doing anything in general, only returning a dummy string when asked for a token.
+
+### 6. Using the vault
+
+When your tests are running, you can use Lowkey Vault instead of the real Azure Key Vault by following the steps described above. If your tests are read-only (not changing any vault content) you can get away with a single vault, but as soon as your tests are writing the vaults, you will need to consider test isolation and potentially setting up multiple vaults for the different scenarios to avoid dependencies between test cases.
+
+### 7. Clean-up
+
+When you are finished with the test execution, you can simply throw away Lowkey Vault data by stopping the container (or the Jar process).
+
+## Examples
+
+- Java: https://github.com/nagyesta/lowkey-vault-example
+- .Net: https://github.com/nagyesta/lowkey-vault-example-dotnet
+- Python: https://github.com/nagyesta/lowkey-vault-example-python
+- Go: https://github.com/nagyesta/lowkey-vault-example-go
+- Docker: https://github.com/nagyesta/lowkey-vault-example-docker
