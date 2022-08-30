@@ -12,6 +12,7 @@ Welcome to the Lowkey Vault wiki!
 - Examples
   - [How to use Lowkey Vault in your tests?](https://github.com/nagyesta/lowkey-vault/wiki/Example:-How-can-you-use-Lowkey-Vault-in-your-tests)
   - [Using a custom SSL certificate with Lowkey Vault](https://github.com/nagyesta/lowkey-vault/wiki/Example:-Using-a-custom-certificate-with-Lowkey-Vault)
+  - [Importing vault contents at startup](https://github.com/nagyesta/lowkey-vault/wiki/Example:-Importing-vault-contents-at-startup)
 - Architecture
   - [Integration with your tests](https://github.com/nagyesta/lowkey-vault/wiki/Architeccture:-Integration-with-your-tests)
   - [Component overview](https://github.com/nagyesta/lowkey-vault/wiki/Architecture:-Component-overview)
