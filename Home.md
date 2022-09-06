@@ -9,6 +9,7 @@ Welcome to the Lowkey Vault wiki!
   - [Secrets](https://github.com/nagyesta/lowkey-vault/wiki/Secrets-feature-reference)
   - [Backup format](https://github.com/nagyesta/lowkey-vault/wiki/Backup-format-in-Lowkey-Vault)
 - [Support us!](https://github.com/nagyesta/lowkey-vault/wiki/Show-your-support!)
+- [Feedback needed](https://github.com/nagyesta/lowkey-vault/discussions/272)
 - Examples
   - [How to use Lowkey Vault in your tests?](https://github.com/nagyesta/lowkey-vault/wiki/Example:-How-can-you-use-Lowkey-Vault-in-your-tests)
   - [Using a custom SSL certificate with Lowkey Vault](https://github.com/nagyesta/lowkey-vault/wiki/Example:-Using-a-custom-certificate-with-Lowkey-Vault)
