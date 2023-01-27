@@ -24,7 +24,7 @@ Please see the following table for the list of supported key APIs.
 | Get certificates             | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificates/get-certificates) |  | |
 | Get deleted certificate      | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificate/get-deleted-certificate) |  | |
 | Get deleted certificates     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificates/get-deleted-certificates) |  | |
-| Import certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/import-certificate/import-certificate) |  | |
+| Import certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/import-certificate/import-certificate) | `7.3` | Since `v1.15.0` |
 | Merge certificate            | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/merge-certificate/merge-certificate) |  | |
 | Purge deleted certificate    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/purge-deleted-certificate/purge-deleted-certificate) |  | |
 | Recover deleted certificate  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/recover-deleted-certificate/recover-deleted-certificate) |  | |
