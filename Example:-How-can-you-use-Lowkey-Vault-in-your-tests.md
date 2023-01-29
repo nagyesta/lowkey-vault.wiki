@@ -45,4 +45,5 @@ When you are finished with the test execution, you can simply throw away Lowkey 
 - .Net: https://github.com/nagyesta/lowkey-vault-example-dotnet
 - Python: https://github.com/nagyesta/lowkey-vault-example-python
 - Go: https://github.com/nagyesta/lowkey-vault-example-go
+- Node.js: https://github.com/nagyesta/lowkey-vault-example-nodejs
 - Docker: https://github.com/nagyesta/lowkey-vault-example-docker
