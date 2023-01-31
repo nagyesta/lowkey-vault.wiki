@@ -20,8 +20,8 @@ Please see the following table for the list of supported key APIs.
 | Get certificate issuers      | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-issuers/get-certificate-issuers) |  | |
 | Get certificate operation    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-operation/get-certificate-operation) | `7.3` | Since `v1.14.0` |
 | Get certificate policy       | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-policy/get-certificate-policy) |  | |
-| Get certificate versions     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-versions/get-certificate-versions) |  | |
-| Get certificates             | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificates/get-certificates) |  | |
+| Get certificate versions     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-versions/get-certificate-versions) | `7.3` | Since `v1.16.0` |
+| Get certificates             | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificates/get-certificates) | `7.3` | Since `v1.16.0` |
 | Get deleted certificate      | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificate/get-deleted-certificate) |  | |
 | Get deleted certificates     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificates/get-deleted-certificates) |  | |
 | Import certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/import-certificate/import-certificate) | `7.3` | Since `v1.15.0` |
