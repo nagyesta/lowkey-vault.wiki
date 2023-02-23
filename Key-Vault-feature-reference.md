@@ -44,6 +44,6 @@ Please see the following table for the list of supported key APIs.
 | Get random bytes    | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/get-random-bytes/get-random-bytes) | `7.3` | Since `v1.5.0` |
 | Rotate key          | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/rotate-key/rotate-key) | `7.3` | Since `v1.6.0` |
 | Update key rotation policy | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/update-key-rotation-policy/update-key-rotation-policy) | `7.3` | Since `v1.7.0` |
-| Release (key)       | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/release/release) | | New in `7.3` |
+| Release (key)       | [link](https://docs.microsoft.com/en-us/rest/api/keyvault/keys/release/release) | ❌ | New in `7.3` |
 
 *Basic support of API version `7.3` was added in `v1.3.0`.
