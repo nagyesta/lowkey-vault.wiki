@@ -10,10 +10,10 @@ Please see the following table for the list of supported key APIs.
 | ------------------- | ------------------------ | --------------------- | -------------------------- |
 | Backup certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/backup-certificate/backup-certificate) | ❌| |
 | Create certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/create-certificate/create-certificate) | `7.3` | Since `v1.14.0` |
-| Delete certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate/delete-certificate) | ❌| |
+| Delete certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate/delete-certificate) | `7.3` | Since `v1.19.0` |
 | Delete certificate contacts  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate-contacts/delete-certificate-contacts) | ❌| |
 | Delete certificate issuer    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate-issuer/delete-certificate-issuer) | ❌| |
-| Delete certificate operation | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate-operation/delete-certificate-operation) | ❌| |
+| Delete certificate operation | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate-operation/delete-certificate-operation) | `7.3` | Since `v1.19.0` |
 | Get certificate              | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate/get-certificate) | `7.3` | Since `v1.14.0` |
 | Get certificate contacts     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-contacts/get-certificate-contacts) | ❌| |
 | Get certificate issuer       | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-issuer/get-certificate-issuer) | ❌| |
@@ -22,12 +22,12 @@ Please see the following table for the list of supported key APIs.
 | Get certificate policy       | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-policy/get-certificate-policy) | `7.3` | Since `v1.17.0` |
 | Get certificate versions     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificate-versions/get-certificate-versions) | `7.3` | Since `v1.16.0` |
 | Get certificates             | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-certificates/get-certificates) | `7.3` | Since `v1.16.0` |
-| Get deleted certificate      | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificate/get-deleted-certificate) | ❌| |
-| Get deleted certificates     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificates/get-deleted-certificates) | ❌| |
+| Get deleted certificate      | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificate/get-deleted-certificate) | `7.3` | Since `v1.19.0` |
+| Get deleted certificates     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/get-deleted-certificates/get-deleted-certificates) | `7.3` | Since `v1.19.0` |
 | Import certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/import-certificate/import-certificate) | `7.3` | Since `v1.15.0` |
 | Merge certificate            | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/merge-certificate/merge-certificate) | ❌| |
-| Purge deleted certificate    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/purge-deleted-certificate/purge-deleted-certificate) | ❌| |
-| Recover deleted certificate  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/recover-deleted-certificate/recover-deleted-certificate) | ❌| |
+| Purge deleted certificate    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/purge-deleted-certificate/purge-deleted-certificate) | `7.3` | Since `v1.19.0` |
+| Recover deleted certificate  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/recover-deleted-certificate/recover-deleted-certificate) | `7.3` | Since `v1.19.0` |
 | Restore certificate          | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/restore-certificate/restore-certificate) | ❌| |
 | Set certificate contacts     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/set-certificate-contacts/set-certificate-contacts) | ❌| |
 | Set certificate issuer       | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/set-certificate-issuer/set-certificate-issuer) | ❌| |
