@@ -8,7 +8,7 @@ Please see the following table for the list of supported key APIs.
 
 | Endpoint            | Azure REST API reference | API version supported | Notes                      |
 | ------------------- | ------------------------ | --------------------- | -------------------------- |
-| Backup certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/backup-certificate/backup-certificate) | ❌| |
+| Backup certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/backup-certificate/backup-certificate) | `7.3` | Since `v1.26.0` |
 | Create certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/create-certificate/create-certificate) | `7.3` | Since `v1.14.0` |
 | Delete certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate/delete-certificate) | `7.3` | Since `v1.19.0` |
 | Delete certificate contacts  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/delete-certificate-contacts/delete-certificate-contacts) | ❌| :heavy_minus_sign: Not planned in MVP |
@@ -28,7 +28,7 @@ Please see the following table for the list of supported key APIs.
 | Merge certificate            | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/merge-certificate/merge-certificate) | ❌| :heavy_minus_sign: Not planned in MVP |
 | Purge deleted certificate    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/purge-deleted-certificate/purge-deleted-certificate) | `7.3` | Since `v1.19.0` |
 | Recover deleted certificate  | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/recover-deleted-certificate/recover-deleted-certificate) | `7.3` | Since `v1.19.0` |
-| Restore certificate          | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/restore-certificate/restore-certificate) | ❌| |
+| Restore certificate          | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/restore-certificate/restore-certificate) | `7.3` | Since `v1.26.0` |
 | Set certificate contacts     | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/set-certificate-contacts/set-certificate-contacts) | ❌| :heavy_minus_sign: Not planned in MVP |
 | Set certificate issuer       | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/set-certificate-issuer/set-certificate-issuer) | ❌| :heavy_minus_sign: Not planned in MVP |
 | Update certificate           | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/update-certificate/update-certificate) | `7.3` | Since `v1.25.0` |
