@@ -1,6 +1,6 @@
 # Certificate types
 
-Lowkey Vault provides experimental support for self-signed certificates using RSA and EC keys simulating software or hardware protection.
+Lowkey Vault provides support for self-signed certificates using `RSA` and `EC` keys simulating software or hardware protection.
 
 # Certificate APIs
 
@@ -35,3 +35,6 @@ Please see the following table for the list of supported key APIs.
 | Update certificate issuer    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/update-certificate-issuer/update-certificate-issuer) | ❌| :heavy_minus_sign: Not planned in MVP |
 | Update certificate operation | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/update-certificate-operation/update-certificate-operation) | ❌| :heavy_minus_sign: Not planned in MVP |
 | Update certificate policy    | [link](https://learn.microsoft.com/en-us/rest/api/keyvault/certificates/update-certificate-policy/update-certificate-policy) | `7.3` | Since `v1.25.0` |
+
+### Note
+In case you need an API endpoint that is not implemented as it was not planned for the MVP, please reach out and let me know more about your use-case!
