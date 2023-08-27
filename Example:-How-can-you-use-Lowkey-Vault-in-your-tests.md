@@ -29,7 +29,23 @@ In every other case, you need to read this section. As the actual vaults inside 
 
 ### 5. Authentication
 
-The real Azure Key Vault authentication supports a number of ways we can provide our credentials. Unfortunately, since Lowkey Vault is not a real service and does not integrate with any Azure services, we can't and shouldn't rely on the real authentication. This means in practice, that when we are preparing our test Key Vault client of the Azure SDK we are using, we need to use a Fake credential token. This is roughly the same on each language. There is a base type for token credentials which is the root of all specific credentials. We need to set up our own credential implementation that is not doing anything in general, only returning a dummy string when asked for a token.
+#### Easy option
+
+By default, the real Azure Key Vault authentication supports a number of ways we can provide our credentials. Unfortunately, since Lowkey Vault is not a real service and does not integrate with any Azure services, we can't and shouldn't rely on the real authentication. This means in practice, that when we are preparing our test Key Vault client of the Azure SDK we are using, we need to use a Fake credential token. This is roughly the same on each language. There is a base type for token credentials which is the root of all specific credentials. We need to set up our own credential implementation that is not doing anything in general, only returning a dummy string when asked for a token.
+
+#### Using DefaultAzureCredential
+
+If you wish to minimize the amount of custom code that is added to the application just for the sake of the tests, then you can try running Lowkey Vault with an additional [Assumed Identity](https://github.com/nagyesta/assumed-identity) container. On a local machine, even the "default" configuration should work most of the time, starting a container with the `169.254.269.254` IP. This will confuse the ManagedIdentityCredential implementation behind the DefaultAzureCredential to use the dummy token provided by Assumed Identity to bypass validation in Lowkey Vault (as it does not require a real token, just the existence of the header).
+
+If you need to execute your tests in the cloud (for example on a CI instance running in Azure), then you cannot use the "default" configuration because `169.254.269.254` will be most likely already in use. To solve this, you need to run Assumed Identity in a non-default configuration, for example by using the exposed port of 8080, accepting requests at http://localhost:8080. In this case, you need to set some environment variable to tell the ManagedIdentityCredential to connect to localhost instead of the default `169.254.269.254` IP. The different client implementations of the different languages require different environment variables, please see these in the example projects or in the table below:
+
+| Name                               | Java | .Net | Python | Go | NodeJs | Example value                                        |
+| ---------------------------------- | ---- | ---- | ------ | -- | ------ | ---------------------------------------------------- |
+| AZURE_POD_IDENTITY_AUTHORITY_HOST  |      |      | X      |    | X      | http://localhost:8080/                               |
+| IMDS_ENDPOINT                      |      |      | X      |    |        | http://localhost:8080/                               |
+| IDENTITY_ENDPOINT                  | X    | X    | X      | X  |        | http://localhost:8080/metadata/identity/oauth2/token |
+| IDENTITY_HEADER                    | X    | X    |        | X  |        | header                                               |
+
 
 ### 6. Using the vault
 
