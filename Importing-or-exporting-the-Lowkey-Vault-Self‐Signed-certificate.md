@@ -43,6 +43,9 @@ Certificate stored in file <exportedcert.pem>
 
 ### 1. Create a copy of the default Java trust store (normally located under `$JAVA_HOME/lib/security/cacerts`)
 
+> [!CAUTION]
+> Importing a publicly available self-signed certificate into your default trust store may introduce security risks. You should prefer to use at least an application specific copy of the key store to reduce the risk.
+
 ```cmd
 cp $JAVA_HOME/lib/security/cacerts mycacerts
 ```
