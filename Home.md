@@ -11,8 +11,9 @@ Welcome to the Lowkey Vault wiki!
   - [Backup format](https://github.com/nagyesta/lowkey-vault/wiki/Backup-format-in-Lowkey-Vault)
 - [Support us!](https://github.com/nagyesta/lowkey-vault/wiki/Show-your-support!)
 - [Feedback needed](https://github.com/nagyesta/lowkey-vault/discussions/272)
-- Examples
+- Guides and examples
   - [How to use Lowkey Vault in your tests?](https://github.com/nagyesta/lowkey-vault/wiki/Example:-How-can-you-use-Lowkey-Vault-in-your-tests)
+  - [Importing or exporting the Lowkey Vault Self‐Signed certificate](https://github.com/nagyesta/lowkey-vault/wiki/Importing-or-exporting-the-Lowkey-Vault-Self%E2%80%90Signed-certificate)
   - [Using a custom SSL certificate with Lowkey Vault](https://github.com/nagyesta/lowkey-vault/wiki/Example:-Using-a-custom-certificate-with-Lowkey-Vault)
   - [Importing vault contents at startup](https://github.com/nagyesta/lowkey-vault/wiki/Example:-Importing-vault-contents-at-startup)
 - Architecture
