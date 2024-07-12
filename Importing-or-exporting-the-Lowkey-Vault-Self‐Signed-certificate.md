@@ -6,7 +6,7 @@ In these situations, you can find [the latest key store here](https://github.com
 > The certificates are valid for multiple years, so no need to worry about frequent renewal effort!
 
 > [!NOTE]
-> The aforementioned key store uses the default password `chageit` as store pass.
+> The aforementioned key store uses the default password `changeit` as store pass.
 
 ## Exporting the certificate from the key store
 
