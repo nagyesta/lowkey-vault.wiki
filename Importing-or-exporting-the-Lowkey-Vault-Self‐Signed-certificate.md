@@ -2,7 +2,7 @@ When you are using Lowkey Vault through HTTPS with the default self-signed certi
 
 In these situations, you can find [the latest key store here](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12).
 
-> [!HINT]
+> [!TIP]
 > The certificates are valid for multiple years, so no need to worry about frequent renewal effort!
 
 > [!NOTE]
