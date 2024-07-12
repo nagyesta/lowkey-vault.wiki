@@ -22,7 +22,7 @@ If you have already initialized Lowkey Vault by importing vaults/keys/secrets at
 As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS as well. Therefore, Lowkey Vault is shipping with a [self-signed certificate](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12). This means that every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case. 
 
 > [!NOTE]
-> In case you need to interact with the [Lowkey Vault key store](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12) containing the default certificate, you can use: `changeme` as password to do so.
+> In case you need to interact with the [Lowkey Vault key store](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12) containing the default certificate, you can use: `changeit` as password to do so.
 
 It is recommended to rely on strict certificate validation by default and only accept self-signed certificates as an exception on the specific envs.
 
