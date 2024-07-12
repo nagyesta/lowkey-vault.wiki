@@ -19,7 +19,12 @@ If you have already initialized Lowkey Vault by importing vaults/keys/secrets at
 
 ### 3. Connecting using HTTPS
 
-As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS as well. Therefore, Lowkey Vault is shipping with a self-signed certificate. This means that every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case. It is recommended to rely on strict certificate validation by default and only accept self-signed certificates as an exception on the specific envs.
+As Azure Key Vault is using HTTPS connections, it is advisable for the test double to mimic this, and use HTTPS as well. Therefore, Lowkey Vault is shipping with a [self-signed certificate](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12). This means that every respectable language will give some kind of error by default as trusting self-signed certificates can be risky. In order to solve this, you will need to either trust only the self-signed certificate of Lowkey Vault, or you may choose to trust all self-signed certificates on your development or CI environment but use proper certificate validation in every other case. 
+
+> [!NOTE]
+> In case you need to interact with the [Lowkey Vault key store](https://github.com/nagyesta/lowkey-vault/blob/main/lowkey-vault-app/src/main/resources/cert/keystore.p12) containing the default certificate, you can use: `changeme` as password to do so.
+
+It is recommended to rely on strict certificate validation by default and only accept self-signed certificates as an exception on the specific envs.
 
 ### 4. Using multiple subdomains (optional)
 
@@ -46,6 +51,8 @@ If you need to execute your tests in the cloud (for example on a CI instance run
 | IDENTITY_ENDPOINT                  | X    | X    | X      | X  |        | http://localhost:8080/metadata/identity/oauth2/token |
 | IDENTITY_HEADER                    | X    | X    |        | X  |        | header                                               |
 
+> [!TIP]
+> If you are using the Assumed Identity container with other than the `169.254.269.254` IP, the same functionality is provided by the recent Lowkey Vault containers as well on the `:8080/metadata/identity/oauth2/token` endpoint, so you don't need two containers.
 
 ### 6. Using the vault
 
