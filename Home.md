@@ -24,4 +24,7 @@ Welcome to the Lowkey Vault wiki!
 
 - Lowkey Vault debuted at [FREE SOFTWARE CONFERENCE 2022](https://freesoftwareconference.eu/schedule/event/94)
   - [See presentation as PDF](https://github.com/nagyesta/lowkey-vault/blob/wiki_assets/.github/assets/LowkeyVault_AzureKeyVaultOnADevMachine_InlineDemo.pdf)
-  - [Video on Youtube](https://www.youtube.com/watch?v=P6dY4ElxZXo)
+  - [Video on YouTube](https://www.youtube.com/watch?v=P6dY4ElxZXo)
+- Lowkey Vault will appear on [Java ON 2024](https://wearecommunity.io/events/java-on-2024/talks/79114)
+  - Presentation as PDF (TBA)
+  - Video on YouTube (TBA)
