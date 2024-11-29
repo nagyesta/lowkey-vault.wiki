@@ -27,4 +27,4 @@ Welcome to the Lowkey Vault wiki!
   - [Video on YouTube](https://www.youtube.com/watch?v=P6dY4ElxZXo)
 - Lowkey Vault will appear on [Java ON 2024](https://wearecommunity.io/events/java-on-2024/talks/79114)
   - [Presentation as PDF](https://github.com/nagyesta/lowkey-vault/blob/a426d613131d7948cf9daa1042e18112eda6676f/.github/assets/JavaON2024_KeepingSecrets.pdf)
-  - [Video on YouTube (Starting at 2:18:35)](https://www.youtube.com/live/germA3FwZt0?si=AIFu3daOcrVSM4ji&t=8315)
+  - [Video on YouTube](https://www.youtube.com/watch?v=xrV74z_jza0)
