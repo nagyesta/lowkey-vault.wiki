@@ -19,6 +19,8 @@ Welcome to the Lowkey Vault wiki!
 - Architecture
   - [Integration with your tests](https://github.com/nagyesta/lowkey-vault/wiki/Architecture:-Integration-with-your-tests)
   - [Component overview](https://github.com/nagyesta/lowkey-vault/wiki/Architecture:-Component-overview)
+- Support
+  - [JDK migration policy](https://github.com/nagyesta/lowkey-vault/wiki/JDK-migration-policy)
 
 ## Conferences and presentations
 
