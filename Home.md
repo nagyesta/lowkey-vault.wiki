@@ -21,6 +21,7 @@ Welcome to the Lowkey Vault wiki!
   - [Component overview](https://github.com/nagyesta/lowkey-vault/wiki/Architecture:-Component-overview)
 - Support
   - [JDK migration policy](https://github.com/nagyesta/lowkey-vault/wiki/JDK-migration-policy)
+  - [Docker image clean-up policy](https://github.com/nagyesta/lowkey-vault/wiki/Docker-image-clean%E2%80%90up-policy)
 
 ## Conferences and presentations
 
