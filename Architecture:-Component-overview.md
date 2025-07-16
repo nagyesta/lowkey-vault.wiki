@@ -73,6 +73,28 @@ classDiagram
         CertificatePolicyController
         CertificateBackupRestoreController
     }
+    class lowkeyvault_controller_V75 {
+        <<package>>
+        KeyController
+        KeyCryptoController
+        KeyBackupRestoreController
+        SecretController
+        SecretBackupRestoreController
+        CertificateController
+        CertificatePolicyController
+        CertificateBackupRestoreController
+    }
+    class lowkeyvault_controller_V76 {
+        <<package>>
+        KeyController
+        KeyCryptoController
+        KeyBackupRestoreController
+        SecretController
+        SecretBackupRestoreController
+        CertificateController
+        CertificatePolicyController
+        CertificateBackupRestoreController
+    }
 
     KeyVaultKeyEntity <|-- AesKeyVaultKeyEntity
     KeyVaultKeyEntity <|-- EcKeyVaultKeyEntity
@@ -97,5 +119,7 @@ classDiagram
     lowkeyvault_controller_V72 --|> lowkeyvault_controller_common
     lowkeyvault_controller_V73 --|> lowkeyvault_controller_common
     lowkeyvault_controller_V74 --|> lowkeyvault_controller_common
+    lowkeyvault_controller_V75 --|> lowkeyvault_controller_common
+    lowkeyvault_controller_V76 --|> lowkeyvault_controller_common
     
 ```
