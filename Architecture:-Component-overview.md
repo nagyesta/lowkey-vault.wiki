@@ -4,7 +4,7 @@ The following diagram shows the most important classes and their relations insid
 ```mermaid
 classDiagram
 
-    note "Key: UML\n---\nPackages contain\ncontroller class\nnames."
+    note "Key:<br>UML Packages contain<br>controller class names.<br>Controllers provide<br>functionality for multiple<br>versions. e.g., 7.2+"
 
     class AesKeyVaultKeyEntity
     class EcKeyVaultKeyEntity
@@ -30,12 +30,10 @@ classDiagram
     class lowkeyvault_controller_common {
         <<package>>
         CommonKeyController
-        CommonKeyCryptoController
         CommonKeyBackupRestoreController
         CommonSecretController
         CommonSecretBackupRestoreController
         CommonCertificateController
-        CommonCertificatePolicyController
         CommonCertificateBackupRestoreController
     }
     class lowkeyvault_controller {
@@ -46,7 +44,6 @@ classDiagram
     class lowkeyvault_controller_V72 {
         <<package>>
         KeyController
-        KeyCryptoController
         KeyBackupRestoreController
         SecretController
         SecretBackupRestoreController
@@ -54,45 +51,8 @@ classDiagram
     class lowkeyvault_controller_V73 {
         <<package>>
         KeyController
-        KeyCryptoController
         KeyBackupRestoreController
-        SecretController
-        SecretBackupRestoreController
         CertificateController
-        CertificatePolicyController
-        CertificateBackupRestoreController
-    }
-    class lowkeyvault_controller_V74 {
-        <<package>>
-        KeyController
-        KeyCryptoController
-        KeyBackupRestoreController
-        SecretController
-        SecretBackupRestoreController
-        CertificateController
-        CertificatePolicyController
-        CertificateBackupRestoreController
-    }
-    class lowkeyvault_controller_V75 {
-        <<package>>
-        KeyController
-        KeyCryptoController
-        KeyBackupRestoreController
-        SecretController
-        SecretBackupRestoreController
-        CertificateController
-        CertificatePolicyController
-        CertificateBackupRestoreController
-    }
-    class lowkeyvault_controller_V76 {
-        <<package>>
-        KeyController
-        KeyCryptoController
-        KeyBackupRestoreController
-        SecretController
-        SecretBackupRestoreController
-        CertificateController
-        CertificatePolicyController
         CertificateBackupRestoreController
     }
 
@@ -118,8 +78,5 @@ classDiagram
     lowkeyvault_controller_common ..> VaultService
     lowkeyvault_controller_V72 --|> lowkeyvault_controller_common
     lowkeyvault_controller_V73 --|> lowkeyvault_controller_common
-    lowkeyvault_controller_V74 --|> lowkeyvault_controller_common
-    lowkeyvault_controller_V75 --|> lowkeyvault_controller_common
-    lowkeyvault_controller_V76 --|> lowkeyvault_controller_common
     
 ```
