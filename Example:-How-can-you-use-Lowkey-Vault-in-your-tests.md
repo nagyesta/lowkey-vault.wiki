@@ -50,8 +50,7 @@ If you need to execute your tests in the cloud (for example on a CI instance run
 | Name                               | Java | .Net | Python | Go | NodeJs | Example value                                        |
 | ---------------------------------- | ---- | ---- | ------ | -- | ------ | ---------------------------------------------------- |
 | AZURE_POD_IDENTITY_AUTHORITY_HOST  |      |      | X      |    | X      | http://localhost:8080/                               |
-| IMDS_ENDPOINT                      |      |      | X      |    |        | http://localhost:8080/                               |
-| IDENTITY_ENDPOINT                  | X    | X    | X      | X  |        | http://localhost:8080/metadata/identity/oauth2/token |
+| IDENTITY_ENDPOINT                  | X    | X    |        | X  |        | http://localhost:8080/metadata/identity/oauth2/token |
 | IDENTITY_HEADER                    | X    | X    |        | X  |        | header                                               |
 
 > [!TIP]
